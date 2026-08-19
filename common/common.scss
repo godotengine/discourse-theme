@@ -1,4 +1,3 @@
-
 :root {
 	--theme-radius: 8px;
 }
@@ -201,6 +200,6 @@ nav.post-controls .actions .double-button:hover button.toggle-like {
 
 
 /* Hide Sign-Up button (login button has same functionality) */
-.header-buttons > .sign-up-button {
+.header-buttons .auth-buttons .sign-up-button {
 	display: none;
 }
